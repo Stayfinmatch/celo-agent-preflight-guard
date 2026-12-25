@@ -1,14 +1,28 @@
 {
   "name": "celo-agent-preflight-guard",
-  "version": "0.1.0",
-  "description": "Pre-settlement USDC/USDt/USDm freeze, OFAC & Self Agent ID preflight middleware for Celo L2 agents",
-  "main": "src/index.ts",
-  "types": "src/index.ts",
+  "version": "0.2.0",
+  "description": "Pre-settlement USDC/USDt/USDm freeze, OFAC SDN & Self Agent ID (SAID) preflight middleware for Celo L2 (eip155:42220) AI agents",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/preflight.test.mjs"
+  },
   "license": "MIT",
-  "author": "Stefan Kachevskii <stefankach@gmail.com>",
+  "author": "Stefan Kachevskii <stefankach@gmail.com> (https://skdatalabs.com)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Stayfinmatch/celo-agent-preflight-guard.git"
+    "url": "git+https://github.com/Stayfinmatch/celo-agent-preflight-guard.git"
+  },
+  "homepage": "https://github.com/Stayfinmatch/celo-agent-preflight-guard#readme",
+  "engines": {
+    "node": ">=18.0.0"
   },
   "keywords": [
     "celo",
@@ -17,6 +31,7 @@
     "x402",
     "usdc",
     "usdt",
+    "usdm",
     "ai-agents",
     "mcp"
   ]
